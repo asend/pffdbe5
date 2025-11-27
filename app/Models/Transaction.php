@@ -22,4 +22,9 @@ class Transaction extends Model
         'type',
         'date_transaction',
     ];
+    
+    public function user()
+    {
+        return $this->belongsTo(User::class);
+    }
 }
